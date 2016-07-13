@@ -1,6 +1,8 @@
 # Error Messages
 
-## Acknowledging multiple users at once is buggy  
+## Acknowledging multiple users at once is buggy 
+
+This is reproducible with users using a single connection to a port. The incidence anecdotally increases with more users.
 
 ```python
 File "/home/aurelia/.venv/local/lib/python2.7/site-packages/gevent/greenlet.py", line 534, in run
