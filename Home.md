@@ -2,7 +2,26 @@
 
 ## Acknowledging multiple users at once is buggy 
 
-This is reproducible with users using a single connection to a port. The incidence anecdotally increases with more users.
+This is reproducible with users using a single connection to a port. The incidence anecdotally increases with more users. (with 2 people - 29 refreshes before error; 3 people - 3 refreshes before error)
+
+```
+# Chat log
+Determining which users are currently in the room ... 
+p1 is currently in the room.
+p3 is currently in the room.
+<p3 has disconnected.>
+<p3 has entered the room.>
+Determining which users are currently in the room ... 
+p2 is currently in the room.
+<p3 has disconnected.>
+<p3 has entered the room.>
+Determining which users are currently in the room ... 
+p1 is currently in the room.
+p2 is currently in the room.
+p3 is currently in the room.
+```
+
+Following Python error appears after the p1 & p3 block and upon the refresh which produces the p2 block
 
 ```python
 File "/home/aurelia/.venv/local/lib/python2.7/site-packages/gevent/greenlet.py", line 534, in run
