@@ -1,7 +1,5 @@
-## ThomasBoyt
-
-With https://github.com/thomasboyt/webpack-dev-server
-
+## [thomasboyt](https://github.com/thomasboyt/webpack-dev-server)
+`bin/npm install git+https://github.com/thomasboyt/webpack-dev-server.git`
 ```
 ➜  aurelia git:(socket-io-T5708) bin/gulp
 [21:06:15] Using gulpfile /src/gulpfile.js
@@ -18,3 +16,9 @@ events.js:141
 Error: ENOENT: no such file or directory, open '/src/node_modules/webpack-dev-server/client/live.bundle.js'
   at Error (native)
 ```
+
+## [mjrussell/pre-dist](https://github.com/mjrussell/webpack-dev-server/tree/pre-dist)
+`bin/npm install git+https://github.com/mjrussell/webpack-dev-server.git#pre-dist`
+`bin/gulp` runs successfully, but navigating to [Benchling locally](http://local.bnch.us:5000/) returns `cannot GET /`.
+
+![Cannot GET](http://i.imgur.com/3jkB58I.png)
