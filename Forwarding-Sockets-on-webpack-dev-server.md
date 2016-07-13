@@ -1,3 +1,7 @@
+## webpack-dev-server
+`bin/npm install webpack-dev-server`
+`bin/gulp` runs successfully, but connections are still being carried out via long-lived polling. 
+
 ## [thomasboyt](https://github.com/thomasboyt/webpack-dev-server)
 `bin/npm install git+https://github.com/thomasboyt/webpack-dev-server.git`
 
