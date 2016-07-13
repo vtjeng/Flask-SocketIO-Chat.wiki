@@ -1,5 +1,8 @@
 ## [thomasboyt](https://github.com/thomasboyt/webpack-dev-server)
 `bin/npm install git+https://github.com/thomasboyt/webpack-dev-server.git`
+
+`bin/gulp` fails to run.
+
 ```
 ➜  aurelia git:(socket-io-T5708) bin/gulp
 [21:06:15] Using gulpfile /src/gulpfile.js
