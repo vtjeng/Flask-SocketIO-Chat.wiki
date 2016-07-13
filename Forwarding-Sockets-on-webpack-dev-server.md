@@ -1,9 +1,11 @@
 ## the FIX
 `arc paste P143 | git apply`
 then run
-`bin/gulp old-build-watch`
-`bin/runworker`
-`bin/run python manage.py run_socketio`
+```
+bin/gulp old-build-watch
+bin/runworker
+bin/run python manage.py run_socketio
+```
 
 ## webpack-dev-server
 `bin/npm install webpack-dev-server`
